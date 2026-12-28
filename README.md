@@ -1,4 +1,4 @@
-# BST Innovation Lab Website
+# BST  Lab Website
 
 A responsive website for the BST Innovation Lab, built for the
 BST Hostel Challenge (BossCoder School of Technology).
